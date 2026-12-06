@@ -2,7 +2,7 @@
 
 ## Save once, share anywhere.
 
-Say "save" to any AI agent and it writes one numbered Markdown record with the full text kept. Every agent writes the same format, so records from Claude, ChatGPT, Gemini or any other agent can be merged and searched together. No database, no install.
+Say "save" to any AI agent and it writes one numbered Markdown record with the full text kept. Every agent writes the same format, so records from Claude, ChatGPT, Gemini or any other agent can be merged and searched together. No database, no install. It only writes Markdown files in your folder when you say save, and asks before saving its rules to your agent's memory.
 
 ## Paid edition
 
