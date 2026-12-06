@@ -7,6 +7,7 @@
   },
   "homepage": "https://github.com/matica0902/Agent-Record-Rules",
   "repository": "https://github.com/matica0902/Agent-Record-Rules",
+  "privacyPolicyUrl": "https://github.com/matica0902/Agent-Record-Rules#privacy",
   "license": "MIT",
   "keywords": ["records", "notes", "markdown", "cross-agent", "no-database"]
 }
