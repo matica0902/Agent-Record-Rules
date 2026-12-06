@@ -68,6 +68,10 @@ Keywords: [Sarah, logo design, coffee, expense]
 **Agent:** Saved.
 ```
 
+## Privacy
+
+This skill only writes Markdown files on your own device. It collects no data and sends nothing to the developer or any other service.
+
 ## License
 
 MIT
