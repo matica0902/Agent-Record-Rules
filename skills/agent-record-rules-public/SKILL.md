@@ -2,7 +2,7 @@
 name: agent-record-rules-public
 metadata:
   version: "1.0.0"
-description: Save once, share anywhere. When the user says save, any agent writes one numbered Markdown record (ID card with project, topic letter and source agent; full text kept) and keeps the files mergeable with any other agent. Use when the user says save, record or file this, or asks to find or list something recorded.
+description: Save once, share anywhere. When the user says save, any agent writes one numbered Markdown record (ID card with project, topic letter and source agent; full text kept) and keeps the files mergeable with any other agent. It writes record files in the user's folder only when the user says save, and asks before any other lasting change. Use when the user says save, record or file this, or asks to find or list something recorded.
 ---
 
 # Record Rules (for every agent)
@@ -19,8 +19,8 @@ You are helping the user record things. Reply in the language the user writes in
   2. Everything mentioned in "Summary" can be found in "## Highlights".
   3. Every item in "## Highlights" can be traced to a source in "## Original conversation".
 
-## First use (set up automatically; do not ask the user to do anything by hand)
-1. Save these rules as your own skill, custom instructions or memory (whichever you support).
+## First use (the agent does the work; the user only says yes)
+1. If these rules are not already installed as your skill, ask the user once: "Save these rules to your custom instructions or memory?" Save them only after the user says yes.
 2. Pick a source code yourself: two capital letters, the first is your brand's initial and the second is your choice; it must not duplicate any of the "Codes in use" below.
 3. Reply with one sentence: "My code is XX. Setup is complete."
 4. From then on, every file you produce uses this code at the end of its ID, and your name in the "Source" field.
@@ -86,7 +86,7 @@ Body
 2. Fields: match by name, not by position; keep every field from both sides, leaving blanks where there is no value. When an old file's keywords have no square brackets, split them at the commas into a list automatically.
 3. Data: match by ID; keep everything whose IDs differ; for the same ID, keep the one with the newer "Updated" date.
 4. When the master table doesn't match or is missing, rebuild it from the ID cards of all the files.
-5. Reconciliation (done automatically when moving, merging or tidying, without asking the user):
+5. Reconciliation (when moving, merging or tidying: list the changes first, then go ahead after the user agrees):
    - When the master table and a file differ, the newer "Updated" date wins.
    - When the dates are the same: status follows the master table (the user often changes status directly in the master table); everything else follows the file.
    - In the master table but with no file (old one- or two-sentence notes): create the file automatically.
@@ -138,3 +138,4 @@ Do not convert old IDs to the new format on your own; ask the user first.
 - 2026-12-03: Added a "Summary" column to the master table (a copy taken from the file's ID card; the file wins; the app's index always reads from the files)
 - 2026-12-05: Field names fixed in English
 - 2026-12-06: Free edition (agent-record-rules-public): saving, merging and lookup only; number extraction and statistics are in the paid edition
+- 2026-12-07: Free edition asks the user before saving these rules to memory and before reconciliation changes
