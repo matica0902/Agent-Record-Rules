@@ -1,0 +1,73 @@
+# Agent Record Rules **You only need one unified agent file.**
+
+## Save once, share anywhere.
+
+Say "save" to any AI agent and it writes one numbered Markdown record with the full text kept. Every agent writes the same format, so records from Claude, ChatGPT, Gemini or any other agent can be merged and searched together. No database, no install.
+
+## Paid edition
+
+The paid edition adds number extraction and statistics: the agent turns the numbers in your records into countable lines, checks each one against the original text, and totals them on request.
+
+- swarms.world: https://swarms.world/prompt/3cb97f9a-99c1-4b66-8ae7-d522d3b1427b
+- Agensi: https://www.agensi.io/skills/agent-record-rules-save-search-notes-no-database
+- SkillHQ: https://skillhq.dev/skills/syncraptorX/agent-record-rules
+
+## Free vs paid
+
+| | Free | Paid |
+|---|---|---|
+| Numbered record with ID card and full text | ✅ | ✅ |
+| Self-check before saving | ✅ | ✅ |
+| Merge records from any agent | ✅ | ✅ |
+| Layered lookup (title, summary, full text) | ✅ | ✅ |
+| Confidential items, export to index.jsonl | ✅ | ✅ |
+| Extract numbers into countable lines | — | ✅ |
+| Check each number against the original text | — | ✅ |
+| Totals and statistics | — | ✅ |
+
+Both editions write the same file format, so records made with the free edition work with the paid edition. If both are installed, the agent follows the paid edition.
+
+## Install
+
+```
+npx skills add matica0902/Agent-Record-Rules
+```
+
+Or copy `skills/agent-record-rules-public/SKILL.md` into your agent's skills folder (for Claude Code: `~/.claude/skills/agent-record-rules-public/SKILL.md`).
+
+## Example
+
+Chat as usual. When you're done, just say "save".
+
+![Example: chat, then say save](example.png)
+
+The file it writes:
+
+```
+---
+ID: Notes-A013-CL
+Title: Coffee with Sarah about logo design
+Project: Notes
+Status: Done
+Date: 2026-12-05
+Updated: 2026-12-05 10:30
+Source: Claude
+Save mode: Full text
+Summary: Coffee meeting with Sarah about the logo design; spent 15 dollars.
+Keywords: [Sarah, logo design, coffee, expense]
+---
+
+## Highlights
+- Met Sarah about the logo design; spent 15 dollars; done.
+
+## Original conversation
+**User:** Had coffee with Sarah today about the logo design. Spent $15.
+**Agent:** Sounds productive. Did you settle on the design?
+**User:** Yes, it's done.
+**User:** save
+**Agent:** Saved.
+```
+
+## License
+
+MIT
