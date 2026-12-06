@@ -39,7 +39,7 @@ Or copy `skills/agent-record-rules-public/SKILL.md` into your agent's skills fol
 
 Chat as usual. When you're done, just say "save".
 
-![Example: chat, then say save](example.png)
+<img width="1520" height="978" alt="example" src="https://github.com/user-attachments/assets/4110e39e-dbd0-4ef1-b308-4a37869740ad" />
 
 The file it writes:
 
