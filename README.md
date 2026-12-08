@@ -1,6 +1,9 @@
+https://github.com/user-attachments/assets/a0d6ff88-45f3-47d2-bfe2-7b313a33afda
+
 [![skills.sh](https://skills.sh/b/matica0902/Agent-Record-Rules)](https://skills.sh/matica0902/Agent-Record-Rules)
 
 # Agent Record Rules **You only need one unified agent file.**
+
 
 ## Save once, share anywhere.
 
