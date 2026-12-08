@@ -1,3 +1,5 @@
+[![skills.sh](https://skills.sh/b/matica0902/Agent-Record-Rules)](https://skills.sh/matica0902/Agent-Record-Rules)
+
 # Agent Record Rules **You only need one unified agent file.**
 
 ## Save once, share anywhere.
