@@ -4,7 +4,7 @@
 
 Install in one step → [Install](#install)
 
-https://github.com/user-attachments/assets/a0d6ff88-45f3-47d2-bfe2-7b313a33afda
+https://github.com/user-attachments/assets/8ffab8cb-2077-49f4-8d7a-9ff688a19300
 
 ## Save once, share anywhere.
 
@@ -120,3 +120,7 @@ This skill only writes Markdown files on your own device. It collects no data an
 ## License
 
 MIT
+
+## 中文版
+
+https://github.com/user-attachments/assets/a0d6ff88-45f3-47d2-bfe2-7b313a33afda
