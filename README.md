@@ -90,13 +90,6 @@ Keywords: [Sarah, logo design, coffee, expense]
 **Agent:** Saved.
 ```
 
-## Paid edition
-
-The paid edition adds number extraction and statistics: the agent turns the numbers in your records into countable lines, checks each one against the original text, and totals them on request.
-
-- swarms.world: https://swarms.world/prompt/3cb97f9a-99c1-4b66-8ae7-d522d3b1427b
-- Agensi: https://www.agensi.io/skills/agent-record-rules-save-search-notes-no-database
-- SkillHQ: https://skillhq.dev/skills/syncraptorX/agent-record-rules
 
 ## Free vs paid
 
