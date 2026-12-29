@@ -91,9 +91,9 @@ Keywords: [Sarah, logo design, coffee, expense]
 ```
 
 
-## Free vs paid
+## Skill vs App
 
-| | Free | Paid |
+|  | Skill (free) | App (coming soon) |
 |---|---|---|
 | Numbered record with ID card and full text | ✅ | ✅ |
 | Self-check before saving | ✅ | ✅ |
@@ -103,6 +103,8 @@ Keywords: [Sarah, logo design, coffee, expense]
 | Extract numbers into countable lines | — | ✅ |
 | Check each number against the original text | — | ✅ |
 | Totals and statistics | — | ✅ |
+
+The skill is complete and free. The App adds number extraction, per-item verification, and statistics — coming soon.
 
 Both editions write the same file format, so records made with the free edition work with the paid edition. If both are installed, the agent follows the paid edition.
 
